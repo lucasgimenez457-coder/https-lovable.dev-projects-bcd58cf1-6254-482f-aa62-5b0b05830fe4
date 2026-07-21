@@ -1,0 +1,1 @@
+# https-lovable.dev-projects-bcd58cf1-6254-482f-aa62-5b0b05830fe4
